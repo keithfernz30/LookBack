@@ -1,0 +1,69 @@
+{
+  "image_path": "samples/sample_fir_img.png",
+  "processing_status": "success",
+  "ocr": {
+    "raw_text": "FIRST INFORMATION REPORT (Under Sec.154 Cr.P.C.) Book No. 949 Serial No. 15 District PS: Year: FIR No.: Date: New Delhi SC4IIIND 2022 Act IPC Sections: 120-B, 384, 389. Suspected Offence- Criminal conspiracy, extortion etc. Day: from Date: 20.04.2021 to 20.04.2021Time: 11:00 hrs. to 11:00 hrs. Information received at PS: CBI, SPECIAL NEW DELHI Entry No.: 05 Date: 16.11.2022 Time: 1300 Hrs. Type of information (Written Oral): Written (The FIR is re-produced from Marathi language written FIR No. 0140/2022 of PS; Thane Nagar). Place of occurrence Thane Direction Distance from Beat No. Address Court Naka, Thane. Incase, outside the limit of this Police Station, then Name of PS District Complainant Informant. Name Shri Vikas Gabaji Dabhade Father's/Husband's Name Shri Gabaji Dabhade Date/year of Birth 1982 Nationality Indian",
+    "ocr_confidence": 0.88
+  },
+  "classification": {
+    "doc_type": "FIR",
+    "confidence": 0.95,
+    "method": "Keywords",
+    "valid_types": [
+      "FIR",
+      "ID_CARD",
+      "CHARGE_SHEET",
+      "POLICE_REPORT"
+    ]
+  },
+  "field_extraction": {
+    "status": "success",
+    "fields_extracted": 9,
+    "confidence": 0.75,
+    "extracted_data": {
+      "fir_no": "0140/2022",
+      "date": "2021-04-20",
+      "all_dates": [
+        "2021-04-20",
+        "2022-11-16"
+      ],
+      "sections": [
+        "120"
+      ],
+      "sections_detailed": [
+        {
+          "section": "120",
+          "description": "Unknown Section"
+        }
+      ],
+      "police_station": "CBI",
+      "complainant": "Shri Vikas Gabaji Dabhade Father",
+      "acts_referenced": [
+        "Indian Penal Code (IPC)"
+      ],
+      "district": "ance from Beat No"
+    }
+  },
+  "detection": {
+    "tags": [
+      "book"
+    ],
+    "confidence": 0.32
+  },
+  "summary": {
+    "detected_document_type": "FIR",
+    "ocr_confidence": 0.88,
+    "classification_confidence": 0.95,
+    "extraction_confidence": 0.75,
+    "fields_extracted": 9,
+    "fir_no": "0140/2022",
+    "date": "2021-04-20",
+    "sections": [
+      "120"
+    ],
+    "detected_objects": [
+      "book"
+    ],
+    "text_preview": "FIRST INFORMATION REPORT (Under Sec.154 Cr.P.C.) Book No. 949 Serial No. 15 District PS: Year: FIR No.: Date: New Delhi SC4IIIND 2022 Act IPC Sections: 120-B, 384, 389. Suspected Offence- Criminal con..."
+  }
+}

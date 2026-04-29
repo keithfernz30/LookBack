@@ -1,0 +1,49 @@
+{
+  "name": "lookback",
+  "license": "0BSD",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "start": "concurrently --names EXPO,AI --prefix-colors cyan,magenta \"expo start\" \"npm run ai-server\"",
+    "start:expo": "expo start",
+    "start:web": "concurrently --names EXPO,AI --prefix-colors cyan,magenta \"expo start --web\" \"npm run ai-server\"",
+    "ai-server": "cd ai_pipeline && ../venv/bin/python server.py",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "build": "npm run build:web",
+    "build:web": "npx expo export:web || npx expo export:web",
+    "build:android": "echo \"Native Android builds require EAS or local Android toolchain. See README for steps.\" && exit 1",
+    "build:ios": "echo \"Native iOS builds require EAS or a macOS environment with Xcode. See README for steps.\" && exit 1"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "^2.2.0",
+    "@uploadthing/react": "^7.3.3",
+    "blynk-library": "^0.5.4",
+    "ethers": "^6.16.0",
+    "expo": "~54.0.13",
+    "expo-camera": "^17.0.9",
+    "expo-file-system": "^19.0.17",
+    "expo-image-picker": "^17.0.8",
+    "expo-status-bar": "~3.0.8",
+    "firebase": "^12.10.0",
+    "hardhat": "^3.3.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.4",
+    "react-native-chart-kit": "^6.12.0",
+    "react-native-dotenv": "^3.4.11",
+    "react-native-svg": "^15.15.3",
+    "react-native-web": "^0.21.0",
+    "react-native-webview": "^13.16.0",
+    "uploadthing": "^7.7.4"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.0",
+    "babel-preset-expo": "^54.0.4",
+    "concurrently": "^9.2.1",
+    "typescript": "~5.9.2"
+  },
+  "private": true
+}
